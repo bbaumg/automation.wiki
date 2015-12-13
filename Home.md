@@ -1,9 +1,9 @@
 Integration with Google Calendar...
-https://developers.google.com/api-client-library/python/
-https://github.com/google/google-api-python-client/blob/master/samples/README.md
-https://github.com/google/google-api-python-client/tree/master/samples/calendar_api
-https://console.developers.google.com/apis/api
-https://developers.google.com/resources/api-libraries/documentation/calendar/v3/python/latest/index.html
+* https://developers.google.com/api-client-library/python/
+* https://github.com/google/google-api-python-client/blob/master/samples/README.md
+* https://github.com/google/google-api-python-client/tree/master/samples/calendar_api
+* https://console.developers.google.com/apis/api
+* https://developers.google.com/resources/api-libraries/documentation/calendar/v3/python/latest/index.html
 
 The steps as I can remember them:
 `
